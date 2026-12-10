@@ -20,7 +20,7 @@
     "build:all": "npm run sync:version && electron-builder --config electron-builder.config.cjs --linux deb AppImage --win nsis --publish never"
   },
   "devDependencies": {
-    "electron": "^45.5.0",
+    "electron": "^45.6.1",
     "electron-builder": "^26.0.12"
   },
   "build": {
