@@ -146,6 +146,7 @@ function ensureCache(force = false) {
     fonts: loadFonts(),
     uiCss: config.readText(config.runtimePath('core', 'ui', 'harness-ui.css')),
     uiJs: config.readText(config.runtimePath('core', 'ui', 'harness-ui.js')),
+    projectBulkDeleteJs: config.readText(config.runtimePath('core', 'ui', 'project-bulk-delete.js')),
     themes: loadThemes(),
   };
   return cache;

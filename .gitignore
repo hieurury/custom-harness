@@ -7,6 +7,9 @@ coverage/
 .cache/
 *.tsbuildinfo
 
+# Local experiments and disposable prototypes (one folder per experiment)
+/experiments/
+
 # Local task history, backups, diagnostics, and screenshots
 /tasks/
 /backup/

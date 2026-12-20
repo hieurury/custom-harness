@@ -1,0 +1,285 @@
+/* Nano Tech / Tek — native OpenCode 2.3 chrome, not a replacement application shell.
+ * Native content is never replaced. Optional core-prompt visibility is reversible.
+ * CSS only applies while this theme owns the root attribute. */
+html[data-hx-theme='nano'] {
+  color-scheme: dark;
+  --nano-bg: var(--hx-bg, #090f12);
+  --nano-fg: var(--hx-fg, #e2e9e9);
+  --nano-accent: var(--hx-accent, #9ce8c4);
+  --nano-panel: color-mix(in srgb, var(--nano-bg) 96%, var(--nano-accent));
+  --nano-raised: color-mix(in srgb, var(--nano-bg) 91%, var(--nano-accent));
+  --nano-line: color-mix(in srgb, var(--nano-accent) 20%, var(--nano-bg));
+  --nano-muted: color-mix(in srgb, var(--nano-fg) 65%, var(--nano-bg));
+  --nano-cyan: color-mix(in srgb, var(--nano-accent) 64%, #6ad9ff);
+  --nano-purple: color-mix(in srgb, var(--nano-accent) 58%, #9f8cff);
+  --nano-glass: color-mix(in srgb, var(--nano-bg) 76%, transparent);
+  --background-base: var(--nano-bg) !important;
+  --background-weak: var(--nano-panel) !important;
+  --background-strong: var(--nano-panel) !important;
+  --background-stronger: var(--nano-raised) !important;
+  --surface-base: var(--nano-panel) !important;
+  --surface-base-hover: var(--nano-raised) !important;
+  --surface-base-active: color-mix(in srgb, var(--nano-accent) 14%, var(--nano-bg)) !important;
+  --surface-raised-base: var(--nano-raised) !important;
+  --surface-raised-strong: color-mix(in srgb, var(--nano-accent) 14%, var(--nano-bg)) !important;
+  --surface-float-base: var(--nano-panel) !important;
+  --surface-weak: var(--nano-panel) !important;
+  --surface-strong: var(--nano-raised) !important;
+  --input-base: var(--nano-panel) !important;
+  --input-hover: var(--nano-raised) !important;
+  --input-active: var(--nano-raised) !important;
+  --input-focus: var(--nano-raised) !important;
+  --input-selected: color-mix(in srgb, var(--nano-accent) 18%, var(--nano-bg)) !important;
+  --input-disabled: var(--nano-panel) !important;
+  --text-base: var(--nano-fg) !important;
+  --text-weak: var(--nano-muted) !important;
+  --text-weaker: color-mix(in srgb, var(--nano-fg) 51%, var(--nano-bg)) !important;
+  --text-strong: var(--nano-fg) !important;
+  --text-stronger: var(--nano-fg) !important;
+  --text-interactive-base: var(--nano-accent) !important;
+  --border-base: var(--nano-line) !important;
+  --border-weak-base: color-mix(in srgb, var(--nano-accent) 13%, var(--nano-bg)) !important;
+  --border-weaker-base: color-mix(in srgb, var(--nano-accent) 9%, var(--nano-bg)) !important;
+  --border-strong-base: color-mix(in srgb, var(--nano-accent) 35%, var(--nano-bg)) !important;
+  --border-hover: var(--nano-accent) !important;
+  --border-selected: var(--nano-accent) !important;
+  --border-focus: var(--nano-accent) !important;
+  --icon-base: var(--nano-muted) !important;
+  --icon-strong-base: var(--nano-fg) !important;
+  --icon-interactive-base: var(--nano-accent) !important;
+  --icon-on-brand-base: var(--nano-bg) !important;
+  --button-primary-base: var(--nano-accent) !important;
+  --button-secondary-base: var(--nano-raised) !important;
+  --surface-brand-base: var(--nano-accent) !important;
+  --text-on-brand-base: var(--nano-bg) !important;
+  --text-on-brand-strong: var(--nano-bg) !important;
+  --v2-background-bg-base: var(--nano-bg) !important;
+  --v2-background-bg-deep: color-mix(in srgb, var(--nano-bg) 85%, #000) !important;
+  --v2-background-bg-layer-01: var(--nano-panel) !important;
+  --v2-background-bg-layer-02: var(--nano-raised) !important;
+  --v2-background-bg-layer-03: color-mix(in srgb, var(--nano-accent) 14%, var(--nano-bg)) !important;
+  --v2-background-bg-layer-04: color-mix(in srgb, var(--nano-accent) 18%, var(--nano-bg)) !important;
+  --v2-background-bg-inverse: var(--nano-fg) !important;
+  --v2-background-bg-contrast: var(--nano-accent) !important;
+  --v2-background-bg-icon-button-contrast: var(--nano-accent) !important;
+  --v2-background-bg-button-neutral: var(--nano-raised) !important;
+  --v2-background-bg-code-path: var(--nano-raised) !important;
+  --v2-background-bg-accent: var(--nano-accent) !important;
+  --v2-text-text-base: var(--nano-fg) !important;
+  --v2-text-text-muted: var(--nano-muted) !important;
+  --v2-text-text-faint: color-mix(in srgb, var(--nano-fg) 51%, var(--nano-bg)) !important;
+  --v2-text-text-accent: var(--nano-accent) !important;
+  --v2-text-text-inverse: var(--nano-bg) !important;
+  --v2-text-text-contrast: var(--nano-bg) !important;
+  --v2-text-text-code-accent: var(--nano-accent) !important;
+  --v2-text-text-code-path: var(--nano-accent) !important;
+  --v2-text-text-accent-hover: color-mix(in srgb, var(--nano-accent) 80%, white) !important;
+  --v2-border-border-base: var(--nano-line) !important;
+  --v2-border-border-muted: color-mix(in srgb, var(--nano-accent) 13%, var(--nano-bg)) !important;
+  --v2-border-border-strong: color-mix(in srgb, var(--nano-accent) 35%, var(--nano-bg)) !important;
+  --v2-border-border-inverse: var(--nano-bg) !important;
+  --v2-border-border-focus: var(--nano-accent) !important;
+  --v2-icon-icon-base: var(--nano-fg) !important;
+  --v2-icon-icon-muted: var(--nano-muted) !important;
+  --v2-icon-icon-faint: color-mix(in srgb, var(--nano-fg) 51%, var(--nano-bg)) !important;
+  --v2-icon-icon-accent: var(--nano-accent) !important;
+  --v2-icon-icon-contrast: var(--nano-bg) !important;
+  --v2-icon-icon-inverse: var(--nano-bg) !important;
+  --v2-icon-icon-accent-hover: color-mix(in srgb, var(--nano-accent) 80%, white) !important;
+  --v2-overlay-simple-overlay-hover: color-mix(in srgb, var(--nano-accent) 7%, transparent) !important;
+  --v2-overlay-simple-overlay-pressed: color-mix(in srgb, var(--nano-accent) 12%, transparent) !important;
+  --v2-overlay-simple-overlay-contrast-hover: #0001 !important;
+  --v2-overlay-simple-overlay-contrast-pressed: #0002 !important;
+  --v2-overlay-simple-overlay-scrim: #0007 !important;
+  --v2-overlay-simple-tab-active-scrim: transparent !important;
+  --v2-overlay-simple-tab-hover-scrim: color-mix(in srgb, var(--nano-accent) 6%, transparent) !important;
+  --v2-overlay-simple-tab-scrim: transparent !important;
+  --v2-overlay-gradient-depth-overlay-depth-top: var(--nano-bg) !important;
+  --v2-overlay-gradient-depth-overlay-depth-bot: transparent !important;
+  --v2-elevation-raised: 0 8px 32px #0005, 0 0 0 1px var(--nano-line) !important;
+  --v2-elevation-floating: 0 18px 64px #0008, 0 0 0 1px var(--nano-line) !important;
+  --font-family-sans: var(--hx-font-uiFont, system-ui), sans-serif !important;
+  --font-family-mono: var(--hx-font-codeFont, monospace) !important;
+  --v2-font-family-sans: var(--font-family-sans) !important;
+  --v2-font-family-code: var(--font-family-mono) !important;
+  --hx-radius: 6px;
+  --hx-font-ui-menu: var(--font-family-sans);
+  --hx-font-code: var(--font-family-mono);
+}
+html[data-hx-theme='nano'] body {
+  background-color: var(--nano-bg) !important;
+  color: var(--nano-fg);
+  font-family: var(--font-family-sans);
+  -webkit-font-smoothing: antialiased;
+  background-image: radial-gradient(ellipse at 75% 18%, color-mix(in srgb, var(--nano-purple) 5%, transparent), transparent 54%), radial-gradient(ellipse at 28% 83%, color-mix(in srgb, var(--nano-accent) 4%, transparent), transparent 62%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+/* Cinema is reversible clipping/visibility, never deletion or a screenshot of
+ * native content. Descendant overrides also cover portals with visibility:auto. */
+html[data-hx-theme='nano'][data-hx-nano-scene='hidden'] [data-hx-nano-scene-surface='true'],
+html[data-hx-theme='nano'][data-hx-nano-scene='hidden'] [data-hx-nano-scene-surface='true'] * {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+html[data-hx-theme='nano'][data-hx-nano-scene='wave'] [data-hx-nano-scene-surface='true'][data-hx-nano-scene-hit='true'] {
+  clip-path: var(--hx-nano-scene-fracture, inset(0)) !important;
+  pointer-events: none !important;
+}
+html[data-hx-theme='nano'][data-hx-nano-scene='wave'] [data-hx-nano-scene-surface='true'][data-hx-nano-scene-hit='true'] * {
+  pointer-events: none !important;
+}
+html[data-hx-theme='nano'][data-hx-nano-scene='rebuild'] [data-hx-nano-scene-surface='true'] {
+  clip-path: circle(var(--hx-nano-reveal, 0px) at var(--hx-nano-scene-x, 50%) var(--hx-nano-scene-y, 50%)) !important;
+  pointer-events: none !important;
+}
+/* Native identity is preserved, sampled into grains rather than replaced. */
+html[data-hx-theme='nano'] [data-hx-nano-cloud='true'] { opacity: 0 !important; }
+html[data-hx-theme='nano'] :is(code, pre, kbd, samp, .font-mono, [data-component='terminal']) {
+  font-family: var(--font-family-mono);
+}
+html[data-hx-theme='nano'] :is([data-slot='sidebar-header'], [data-slot='header'], [data-slot='titlebar-v2']) {
+  border-color: var(--nano-line) !important;
+  background-color: var(--nano-panel);
+  background-image: linear-gradient(90deg, transparent 30%, color-mix(in srgb, var(--nano-accent) 4%, transparent), transparent 75%);
+}
+html[data-hx-theme='nano'] :is([data-component='composer'], [data-slot='user-message-body'], [data-component='tool-output'], [data-component='task-tool-surface']) {
+  background-color: var(--nano-panel) !important;
+  border-radius: 7px !important;
+  box-shadow: inset 0 0 0 1px var(--nano-line), 0 3px 16px #0002;
+  background-image: radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--nano-accent) 7%, transparent) .6px, transparent .8px);
+  background-size: 9px 9px;
+}
+html[data-hx-theme='nano'] [data-component='composer']:focus-within {
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--nano-accent) 48%, var(--nano-bg)), 0 0 28px color-mix(in srgb, var(--nano-accent) 5%, transparent);
+}
+html[data-hx-theme='nano'] [data-component='composer-editor'] { caret-color: var(--nano-accent); }
+html[data-hx-theme='nano'] [data-component='composer'][data-hx-nano-prompt='closed'] {
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+html[data-hx-theme='nano'] [data-hx-nano-prompt-shell='closed'] {
+  visibility: hidden !important;
+  pointer-events: none !important;
+  opacity: 0 !important;
+}
+html[data-hx-theme='nano']::highlight(hx-nano-synthesis) {
+  color: color-mix(in srgb, currentColor 20%, transparent);
+  text-shadow: none;
+  background: transparent;
+}
+html[data-hx-theme='nano']::highlight(hx-nano-synthesis-1) { color: color-mix(in srgb, currentColor 36%, transparent); }
+html[data-hx-theme='nano']::highlight(hx-nano-synthesis-2) { color: color-mix(in srgb, currentColor 52%, transparent); }
+html[data-hx-theme='nano']::highlight(hx-nano-synthesis-3) { color: color-mix(in srgb, currentColor 68%, transparent); }
+html[data-hx-theme='nano']::highlight(hx-nano-synthesis-4) { color: color-mix(in srgb, currentColor 84%, transparent); }
+/* This is the requested interactive material core, NOT a Harness/settings button.
+ * It has no visible button chrome; native reading surfaces always win hit tests. */
+html[data-hx-theme='nano'] #hx-nano-core-control {
+  position: fixed !important;
+  left: 0 !important;
+  top: 0 !important;
+  z-index: 2147483101 !important;
+  border: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  outline: none;
+  transition: none !important;
+  cursor: pointer;
+  contain: layout style;
+}
+html[data-hx-theme='nano'] #hx-nano-core-control[hidden] { display: none !important; }
+html[data-hx-theme='nano'] #hx-nano-core-control:focus-visible {
+  outline: none;
+}
+html[data-hx-theme='nano'] #hx-nano-core-control:hover {
+  filter: drop-shadow(0 0 12px color-mix(in srgb, var(--nano-accent) 32%, transparent));
+}
+html[data-hx-theme='nano'] #hx-nano-hud {
+  position: fixed;
+  z-index: 2147483102;
+  bottom: auto;
+  right: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  pointer-events: none;
+}
+/* Counter DOM is solely an accessible, invisible hit area. No modal/panel UI. */
+html[data-hx-theme='nano'] #hx-nano-hud {
+  width: 266px;
+  height: 102px;
+  opacity: 1;
+  transform: none;
+  transition: none;
+  background: none !important;
+  box-shadow: none !important;
+}
+html[data-hx-theme='nano'] #hx-nano-hud > button {
+  width: 100%;
+  height: 100%;
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+  color: transparent !important;
+  box-shadow: none !important;
+  outline: none;
+  pointer-events: none;
+}
+html[data-hx-theme='nano'] #hx-nano-hud[data-awake='true'] > button { pointer-events: auto; }
+html[data-hx-theme='nano'] :is(button, [role='button'], [role='tab']) {
+  border-radius: 5px;
+  transition: background-color .15s, box-shadow .15s, border-color .15s;
+}
+html[data-hx-theme='nano'] :is(button, [role='button'], [role='tab']):focus-visible {
+  outline-color: var(--nano-accent);
+}
+html[data-hx-theme='nano'] [data-action='composer-submit'] {
+  background: var(--nano-accent) !important;
+  color: var(--nano-bg) !important;
+  box-shadow: 0 0 15px color-mix(in srgb, var(--nano-accent) 14%, transparent);
+}
+html[data-hx-theme='nano'] [data-action='composer-submit'] [data-slot='icon-svg'] { color: inherit !important; }
+html[data-hx-theme='nano'] :is([data-component='menu-v2-content'], .desktop-app-menu, .desktop-app-menu-sub, [data-slot='dialog-container'], [data-component='composer-suggestions'], [role='listbox']) {
+  background-color: var(--nano-panel) !important;
+  border-color: var(--nano-line) !important;
+  border-radius: 7px !important;
+  box-shadow: 0 0 0 1px var(--nano-line), 0 18px 64px #0008 !important;
+}
+html[data-hx-theme='nano'] :is([role='menuitem'], [role='option']):is(:hover, [data-highlighted], [aria-selected='true']) {
+  background: color-mix(in srgb, var(--nano-accent) 9%, var(--nano-bg)) !important;
+  color: var(--nano-fg) !important;
+}
+html[data-hx-theme='nano'] :is([data-component='markdown-code'], [data-component='markdown'] pre) {
+  background-color: color-mix(in srgb, var(--nano-bg) 85%, #000) !important;
+  border-color: var(--nano-line) !important;
+  border-radius: 6px !important;
+  box-shadow: inset 2px 0 color-mix(in srgb, var(--nano-accent) 35%, transparent);
+}
+html[data-hx-theme='nano'] :is([data-component='markdown'][data-streaming], [data-slot='session-turn-thinking-row']) {
+  text-decoration-color: var(--nano-accent);
+}
+html[data-hx-theme='nano'] .hx-panel {
+  border-radius: 8px;
+  box-shadow: 0 0 0 1px var(--nano-line), 0 24px 90px #0009;
+}
+html[data-hx-theme='nano'] [data-component='composer'] {
+  transition: box-shadow .25s ease, border-color .25s ease;
+}
+html[data-hx-theme='nano'] [data-component='composer'][data-hx-nano-prompt='open'] {
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--nano-accent) 40%, var(--nano-bg)), 0 0 34px color-mix(in srgb, var(--nano-accent) 8%, transparent), 0 12px 36px #0004;
+}
+html[data-hx-theme='nano'] :is(.desktop-app-menu, .desktop-app-menu-sub, [data-slot='dialog-container'], [data-component='markdown-code']) {
+  background-image: linear-gradient(135deg, color-mix(in srgb, var(--nano-accent) 3%, transparent), transparent 55%);
+}
+html[data-hx-theme='nano']:not([data-hx-nano-motion='full']) #hx-nano-hud {
+  display: none;
+}
+html[data-hx-theme='nano'] ::selection { background: color-mix(in srgb, var(--nano-accent) 30%, transparent); }
+html[data-hx-theme='nano']:not([data-hx-nano-motion='full']) :is(button, [role='button'], [role='tab']) { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  html[data-hx-theme='nano'] :is(button, [role='button'], [role='tab']) { transition: none; }
+}

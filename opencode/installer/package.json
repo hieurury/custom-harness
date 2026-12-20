@@ -1,6 +1,6 @@
 {
   "name": "opencode-harness-installer",
-  "version": "1.0.0-rc.3",
+  "version": "1.0.0-rc.4",
   "description": "Installer for Custom Harness desktop integrations, themes, fonts, effects and companions",
   "main": "main.js",
   "author": "hieurury",
@@ -12,8 +12,9 @@
   "license": "MIT",
   "scripts": {
     "start": "electron .",
-    "test": "node --test ../tests/installer.test.js ../tests/updater.test.js",
+    "test": "node --test ../tests/installer.test.js ../tests/updater.test.js ../tests/nano.test.js",
     "test:ui": "electron --no-sandbox ../tests/ui-electron.js",
+    "test:nano-ui": "electron ../tests/nano-electron.js",
     "sync:version": "node ../scripts/sync-version.js",
     "build:linux": "npm run sync:version && electron-builder --linux deb AppImage --publish never",
     "build:win": "npm run sync:version && electron-builder --config electron-builder.config.cjs --win nsis --publish never",

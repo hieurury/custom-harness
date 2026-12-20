@@ -54,12 +54,52 @@ from the application's native theme picker.
 
 ## Development and tests
 
+### Nano Tech / Tek
+
+Open **OpenCode menu → Harness → Giao diện → Nano Tech** (fallback:
+**Ctrl+Shift+H**). Nano Tech styles the native layout and is operated by Tek: a
+single click sends a wave across the core skin from the hit point, while a double click toggles the native
+prompt without clearing drafts. It reacts to prompt input/send,
+assistant text/code, and opening/closing surfaces. Choose **Thấp / Vừa / Cao /
+Hell** and one of four material signatures in the theme options. Vừa is the
+default; Hell is deliberately expensive. System Reduce motion is respected.
+The core stays near the screen center and smoothly avoids reading surfaces, rather
+than chasing each action. Tek is particle-only: no solid code icon, outer ring,
+tooltip or modal HUD. Algorithm particles route continuously; idle forms include
+DNA, leafy trees, feathered birds, an anatomical volumetric human and jellyfish.
+Large, fast **random demo** content/token/code figures appear only occasionally
+while idle, carry `~ / DEMO`, then reclaim after about three seconds; they are not
+provider usage. A few more clearly lit material grains leave specific Tek nodes,
+remain with built entities, then return to those same moving slots. Assembly and
+return flights get short trails and a small glow, without a mass destruction cloud;
+cards use the restored slow 1.65-second frontier and its exact reverse on close.
+Stream glyphs settle locally and crossfade into native text.
+An 8-second accretion-and-UI-reconstruction intro can be skipped with Space
+or disabled, with no fake verification screens. A richer nebula/dust backdrop is
+optional. Native identity and Harness logos/names are preserved.
+Rapid clicks heat the core through amber/orange/red into an optional full-screen
+shatter-and-rebuild sequence, scaled from Low to cinematic Hell. **Esc** restores
+immediately. This hides/clips visuals only: the original UI, drafts and content
+are never deleted or replaced. `overload` disables the sequence without disabling waves.
+New visible stream glyphs can synthesize from grains without replacing text nodes;
+selection immediately restores native text. Confirmed sends reclaim an empty
+prompt without touching drafts. **Animation lắp ghép thẻ** can be
+disabled for immediate UI, independently of core animation. Disable **Double click
+Tek bật/tắt prompt** to keep the native composer permanently visible.
+See [the theme guide](runtime/themes/nano/README.md) for event contracts and limits.
+
+New runtime payloads are picked up on desktop restart. Do not close an active
+agent session automatically. Existing font, pet and other theme preferences are
+preserved.
+
 From the repository root:
 
 ```bash
 npm --prefix opencode/installer ci
 npm --prefix opencode/installer test
-xvfb-run -a npm --prefix opencode/installer run test:ui
+node --test opencode/tests/nano.test.js
+npm --prefix opencode/installer run test:ui
+npm --prefix opencode/installer run test:nano-ui
 npm --prefix opencode/installer run build:linux
 ```
 

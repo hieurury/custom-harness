@@ -1,0 +1,41 @@
+{
+  "name": "Nano Tech",
+  "description": "Tek vật liệu nhẹ: hạt thật tách–nhập lõi, dựng khối chậm và thu hồi đảo chiều, kết chữ mềm; giữ nguyên UI và bản nháp.",
+  "version": "1.6.0",
+  "scope": "visual",
+  "options": [
+    {
+      "id": "palette", "type": "palette", "group": "Vật liệu", "label": "Chromatic signature", "default": "graphite",
+      "customColors": { "bg": "#090f12", "fg": "#e2e9e9", "accent": "#9ce8c4" },
+      "customLabels": { "bg": "Nền vật liệu", "fg": "Chữ", "accent": "Phổ phát xạ" },
+      "palettes": [
+        { "id": "graphite", "name": "Carbon / Jade", "bg": "#090f12", "fg": "#e2e9e9", "accent": "#9ce8c4" },
+        { "id": "ion", "name": "Abyss / Ion", "bg": "#080e19", "fg": "#e0eafb", "accent": "#78caff" },
+        { "id": "amethyst", "name": "Void / Amethyst", "bg": "#100d18", "fg": "#eee5fa", "accent": "#cba4ff" },
+        { "id": "solar", "name": "Obsidian / Solar", "bg": "#140f0c", "fg": "#f4e9da", "accent": "#f4be75" }
+      ]
+    },
+    {
+      "id": "graphics", "type": "segmented", "group": "Đồ họa", "label": "Mật độ nano + cường độ sóng · Hell sử dụng nhiều GPU/CPU", "default": "medium",
+      "choices": [ { "value": "low", "label": "Thấp" }, { "value": "medium", "label": "Vừa" }, { "value": "high", "label": "Cao" }, { "value": "hell", "label": "Hell" } ]
+    },
+    {
+      "id": "motion", "type": "segmented", "group": "Đồ họa", "label": "Chuyển động · luôn tôn trọng Reduce motion của hệ thống", "default": "full",
+      "choices": [ { "value": "full", "label": "Đầy đủ" }, { "value": "reduced", "label": "Hạn chế" }, { "value": "off", "label": "Tắt" } ]
+    },
+    { "id": "ambient", "type": "toggle", "group": "Tương tác", "label": "Tek tự chủ và sóng lan trên toàn bộ bề mặt từ điểm click", "default": true },
+    { "id": "backdrop", "type": "toggle", "group": "Đồ họa", "label": "Nền tinh vân, bụi đa lớp và đường trường chuyển động nhẹ", "default": true },
+    { "id": "overload", "type": "toggle", "group": "Tương tác", "label": "Click dồn Tek: nóng đỏ → nổ → tái tạo UI · Esc hồi phục ngay", "default": true },
+    { "id": "corePrompt", "type": "toggle", "group": "Tương tác", "label": "Double click Tek bật/tắt prompt · luôn giữ nguyên bản nháp", "default": true },
+    { "id": "hud", "type": "toggle", "group": "Tương tác", "label": "Số minh họa ngẫu nhiên khi rảnh · tự thu hồi sau 3 giây · không phải usage thực", "default": true },
+    { "id": "intro", "type": "toggle", "group": "Tương tác", "label": "Intro lõi gom hạt → dựng toàn bộ UI · 8 giây · Space bỏ qua", "default": true },
+    { "id": "organic", "type": "toggle", "group": "Tương tác", "label": "Dạng sống khi nghỉ: DNA, cây, chim, người, sứa", "default": true },
+    { "id": "glyphs", "type": "toggle", "group": "Tương tác", "label": "Nano kết từng chữ trò chuyện / code đang stream", "default": true },
+    { "id": "assembly", "type": "toggle", "group": "Tương tác", "label": "Dựng khối từ từ / thu hồi đảo chiều · tắt để UI hiện ngay", "default": true },
+    { "id": "typing", "type": "toggle", "group": "Tương tác", "label": "Hạt kết tụ tại cursor khi nhập prompt", "default": true },
+    { "id": "stream", "type": "toggle", "group": "Tương tác", "label": "Code synthesis khi agent stream chữ, code và tool output", "default": true },
+    { "id": "transitions", "type": "toggle", "group": "Tương tác", "label": "Lắp ghép / phân rã khi mở và đóng menu, dialog", "default": true },
+    { "id": "uiFont", "type": "font", "kind": "ui", "group": "Font chữ", "label": "Font giao diện", "default": "system", "choices": ["system", "jetbrains-mono"] },
+    { "id": "codeFont", "type": "font", "kind": "code", "group": "Font chữ", "label": "Font code / terminal", "default": "jetbrains-mono", "choices": ["jetbrains-mono", "system"] }
+  ]
+}

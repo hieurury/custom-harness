@@ -1,0 +1,223 @@
+{
+  "name": "Nano Tech",
+  "description": "Translucent Glass & Hyper-Intelligent Nano Entity (v4.0): TEK cỡ lớn 2x biến hóa đa chiều (tesseract, gyroscope, neural web, torus knot, quantum orbital...), loại bỏ logo/lời chào thừa để tập trung TEK, ôm trọn khung dữ liệu khi làm việc & phát luồng tiến độ thực song song.",
+  "version": "4.0.0",
+  "scope": "visual",
+  "options": [
+    {
+      "id": "palette",
+      "type": "palette",
+      "group": "Vật liệu",
+      "label": "Chromatic signature",
+      "default": "graphite",
+      "customColors": {
+        "bg": "#070b0e",
+        "fg": "#e4eeec",
+        "accent": "#5ef2c2"
+      },
+      "customLabels": {
+        "bg": "Nền vật liệu",
+        "fg": "Chữ",
+        "accent": "Phổ phát xạ"
+      },
+      "palettes": [
+        {
+          "id": "graphite",
+          "name": "Carbon / Jade",
+          "bg": "#070b0e",
+          "fg": "#e4eeec",
+          "accent": "#5ef2c2"
+        },
+        {
+          "id": "ion",
+          "name": "Stark / Arc Ion",
+          "bg": "#060b14",
+          "fg": "#e2ecfc",
+          "accent": "#4dc8ff"
+        },
+        {
+          "id": "amethyst",
+          "name": "Void / Quantum",
+          "bg": "#0b0814",
+          "fg": "#eee6fc",
+          "accent": "#c084fc"
+        },
+        {
+          "id": "solar",
+          "name": "Mark-85 / Solar",
+          "bg": "#100a08",
+          "fg": "#f5eadc",
+          "accent": "#ffb347"
+        }
+      ]
+    },
+    {
+      "id": "graphics",
+      "type": "segmented",
+      "group": "Đồ họa",
+      "label": "Mật độ hạt nano + hiệu ứng · Hell dùng nhiều GPU/CPU",
+      "default": "medium",
+      "choices": [
+        {
+          "value": "low",
+          "label": "Thấp"
+        },
+        {
+          "value": "medium",
+          "label": "Vừa"
+        },
+        {
+          "value": "high",
+          "label": "Cao"
+        },
+        {
+          "value": "hell",
+          "label": "Hell"
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "type": "segmented",
+      "group": "Đồ họa",
+      "label": "Chuyển động · luôn tôn trọng Reduce motion của hệ thống",
+      "default": "full",
+      "choices": [
+        {
+          "value": "full",
+          "label": "Đầy đủ"
+        },
+        {
+          "value": "reduced",
+          "label": "Hạn chế"
+        },
+        {
+          "value": "off",
+          "label": "Tắt"
+        }
+      ]
+    },
+    {
+      "id": "swarm",
+      "type": "toggle",
+      "group": "Đồ họa",
+      "label": "Đàn hạt nano trôi đa tầng, nối mạch khi gần con trỏ",
+      "default": true
+    },
+    {
+      "id": "lattice",
+      "type": "toggle",
+      "group": "Đồ họa",
+      "label": "Lưới kỹ thuật vi mạch hai tầng trên nền",
+      "default": true
+    },
+    {
+      "id": "backdrop",
+      "type": "toggle",
+      "group": "Đồ họa",
+      "label": "Nền chiều sâu khí quyển và thị sai theo con trỏ",
+      "default": true
+    },
+    {
+      "id": "shockwave",
+      "type": "toggle",
+      "group": "Tương tác",
+      "label": "Sóng năng lượng nano lan ra từ điểm click",
+      "default": true
+    },
+    {
+      "id": "tek",
+      "type": "toggle",
+      "group": "Tương tác",
+      "label": "TEK: thực thể hạt nano 3D cỡ lớn (2x) biến hình đa chiều, tự động ôm trọn khung dữ liệu khi làm việc",
+      "default": true
+    },
+    {
+      "id": "overload",
+      "type": "toggle",
+      "group": "Tương tác",
+      "label": "Click dồn Tek: quá nhiệt → hút lõi → nổ → tái dựng UI · Esc hồi phục ngay",
+      "default": true
+    },
+    {
+      "id": "corePrompt",
+      "type": "toggle",
+      "group": "Tương tác",
+      "label": "Ô nhập là thực thể vật liệu: ẩn khi trống, double click/Enter Tek để mở · tự thu hồi sau khi gửi · giữ bản nháp",
+      "default": true
+    },
+    {
+      "id": "intro",
+      "type": "toggle",
+      "group": "Tương tác",
+      "label": "Intro quỹ đạo gom hạt → kích hoạt lõi → dựng UI · ~6,5 giây · Space/Esc bỏ qua",
+      "default": true
+    },
+    {
+      "id": "organic",
+      "type": "toggle",
+      "group": "Tương tác",
+      "label": "Biến hóa tự chủ: tesseract 4D, gyroscope, torus knot, neural web, metatron, quantum orbital, galaxy, lotus...",
+      "default": true
+    },
+    {
+      "id": "glyphs",
+      "type": "toggle",
+      "group": "Tương tác",
+      "label": "Nano kết từng chữ agent đang stream (không thay đổi nội dung)",
+      "default": true
+    },
+    {
+      "id": "typing",
+      "type": "toggle",
+      "group": "Tương tác",
+      "label": "Hạt bay từ lõi tới con trỏ khi nhập prompt",
+      "default": true
+    },
+    {
+      "id": "workStream",
+      "type": "toggle",
+      "group": "Tương tác",
+      "label": "Luồng & tiến độ thực: TEK ôm trọn UI dữ liệu khi làm việc, sinh luồng hạt song song và thanh tiến độ thực (không số liệu ảo)",
+      "default": true
+    },
+    {
+      "id": "assembly",
+      "type": "toggle",
+      "group": "Tương tác",
+      "label": "Thẻ artifact/diff dựng khối từ lõi · thao tác bất kỳ hoàn tất ngay",
+      "default": true
+    },
+    {
+      "id": "transitions",
+      "type": "toggle",
+      "group": "Tương tác",
+      "label": "Lắp ghép khi mở / phân rã về lõi khi đóng menu, dialog (chỉ hạt, không sao chép nội dung)",
+      "default": true
+    },
+    {
+      "id": "uiFont",
+      "type": "font",
+      "kind": "ui",
+      "group": "Font chữ",
+      "label": "Font giao diện",
+      "default": "system",
+      "choices": [
+        "system",
+        "jetbrains-mono"
+      ]
+    },
+    {
+      "id": "codeFont",
+      "type": "font",
+      "kind": "code",
+      "group": "Font chữ",
+      "label": "Font code / terminal",
+      "default": "jetbrains-mono",
+      "choices": [
+        "jetbrains-mono",
+        "system"
+      ]
+    }
+  ]
+}

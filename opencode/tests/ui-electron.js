@@ -5,6 +5,9 @@ const fs = require('fs');
 const path = require('path');
 const assert = require('assert/strict');
 const { createCatalog, readOptions } = require('../installer/catalog.js');
+fs.mkdirSync('/tmp/opencode/harness-ui-qa/user-data', { recursive: true });
+app.setPath('userData', '/tmp/opencode/harness-ui-qa/user-data');
+const deadline = setTimeout(() => { console.error('Installer UI fixture exceeded deadline'); app.exit(1); }, 45000);
 let recorded;
 app.whenReady().then(async () => {
   let win;
@@ -18,7 +21,7 @@ app.whenReady().then(async () => {
     ipcMain.handle('test:targets', () => targets.map(({ id, name }) => ({ id, name })));
     ipcMain.handle('test:status', (_e, { targetId }) => states.get(targetId));
     ipcMain.handle('test:install', (_e, opts) => { recorded = opts; return { ok: true, status: { ...states.get(opts.targetId), asarState: 'patched' } }; });
-    win = new BrowserWindow({ show: false, width: 850, height: 1050, webPreferences: { preload: path.join(__dirname, 'ui-preload.js'), sandbox: false, contextIsolation: true } });
+    win = new BrowserWindow({ show: false, width: 850, height: 1050, webPreferences: { preload: path.join(__dirname, 'ui-preload.js'), sandbox: false, contextIsolation: true, offscreen: true, backgroundThrottling: false } });
     const errors = [];
     win.webContents.on('preload-error', (_e, file, error) => console.error(file, error.stack));
     win.webContents.on('console-message', (_e, level, text) => { if (level >= 3) { errors.push(text); console.error('Renderer:', text); } });
@@ -71,6 +74,6 @@ app.whenReady().then(async () => {
     assert.deepEqual(errors, []);
     console.log('PASS: installer tabs/options/isolation/install IPC; menu mount/reopen/keyboard/cleanup; no overflow or renderer errors');
     console.log('Screenshot: /tmp/opencode/harness-ui-qa/installer.png');
-    app.exit(0);
+    clearTimeout(deadline);app.exit(0);
   } catch (e) { console.error(e); app.exit(1); }
 });

@@ -5,6 +5,17 @@ Notable project changes are recorded here. Versions use the format
 
 ## Unreleased
 
+## 1.0.0-rc.4
+
+- Add a Delete Project submenu (`Dự án hiện tại` / `Nhiều dự án`) and a
+  multi-select bulk project deletion modal with confirmation, search,
+  progress tracking, and safety verification for Antigravity.
+- Add the interactive Nano Tech / Tek theme for both OpenCode and
+  Antigravity, with four graphics tiers, four color signatures, and
+  automated verification tests.
+- Add local `/experiments/` ignore rules and stabilize headless Electron UI
+  tests for CI.
+
 ## 1.0.0-rc.3
 
 - Add a root MIT license for project-authored source code and include project

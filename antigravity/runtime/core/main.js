@@ -114,6 +114,9 @@ async function applyTheme(wc, opts = {}) {
       } else {
         await wc.executeJavaScript(tc.uiJs).catch((e) => config.log('ui error:', e.message));
       }
+      if (tc.projectBulkDeleteJs) {
+        await wc.executeJavaScript(tc.projectBulkDeleteJs).catch((e) => config.log('project bulk delete error:', e.message));
+      }
     }
 
     // 5. Pet Runtime (Smart update without destroying/reloading living pets)

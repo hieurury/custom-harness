@@ -1,0 +1,528 @@
+/* ==========================================================================
+ * Nano Tech v4.0 — Translucent Glass & Hyper-Intelligent Nano Entity
+ * Antigravity Harness Theme
+ * Variables injected by Harness:
+ *   --hx-bg --hx-fg --hx-accent --hx-font-uiFont --hx-font-codeFont
+ * ======================================================================== */
+:root {
+  --hx-surface-deep: color-mix(in srgb, var(--hx-bg) 82%, #000);
+  --hx-surface:      color-mix(in srgb, var(--hx-bg) 76%, var(--hx-accent) 2.5%);
+  --hx-surface2:     color-mix(in srgb, var(--hx-bg) 68%, var(--hx-accent) 5%);
+  --hx-glass-bg:     color-mix(in srgb, var(--hx-bg) 66%, color-mix(in srgb, var(--hx-accent) 3%, transparent));
+  --hx-glass-strong: color-mix(in srgb, var(--hx-bg) 76%, color-mix(in srgb, var(--hx-accent) 3%, transparent));
+  --hx-glass-edge:   color-mix(in srgb, var(--hx-accent) 18%, color-mix(in srgb, var(--hx-fg) 10%, transparent));
+  --hx-glass-hi:     color-mix(in srgb, var(--hx-accent) 14%, color-mix(in srgb, var(--hx-fg) 10%, transparent));
+  --hx-hover:        color-mix(in srgb, var(--hx-accent) 12%, color-mix(in srgb, var(--hx-fg) 5%, transparent));
+  --hx-active:       color-mix(in srgb, var(--hx-accent) 20%, transparent);
+  --hx-line:         color-mix(in srgb, var(--hx-accent) 36%, var(--hx-bg));
+  --hx-line-dim:     color-mix(in srgb, var(--hx-accent) 18%, var(--hx-bg));
+  --hx-dim:          color-mix(in srgb, var(--hx-fg) 62%, var(--hx-bg));
+  --hx-radius:       8px;
+  --hx-frame:        0 0 0 1px var(--hx-line);
+  --hx-font-ui-menu: var(--hx-font-uiFont);
+  --hx-font-code:    var(--hx-font-codeFont);
+}
+
+/* 1. App colour & subtle radius tokens ----------------------------------- */
+:root,
+body,
+body[data-agy-theme],
+body.dark,
+body.theme-dark {
+  --background: var(--hx-bg) !important;
+  --body-background: var(--hx-bg) !important;
+  --shell: transparent !important;
+  --shell-canvas: transparent !important;
+  --sidebar: var(--hx-glass-strong) !important;
+  --sidebar-foreground: var(--hx-fg) !important;
+  --sidebar-primary: var(--hx-accent) !important;
+  --sidebar-primary-foreground: var(--hx-bg) !important;
+  --sidebar-accent: var(--hx-active) !important;
+  --sidebar-accent-foreground: var(--hx-fg) !important;
+  --sidebar-border: var(--hx-glass-edge) !important;
+  --sidebar-ring: var(--hx-accent) !important;
+  --sidebar-secondary: color-mix(in srgb, var(--hx-bg) 70%, var(--hx-accent) 5%) !important;
+  --sidebar-muted: color-mix(in srgb, var(--hx-bg) 74%, var(--hx-accent) 3.5%) !important;
+  --card: var(--hx-glass-bg) !important;
+  --card-foreground: var(--hx-fg) !important;
+  --glass: var(--hx-glass-bg) !important;
+  --popover: var(--hx-glass-strong) !important;
+  --popover-foreground: var(--hx-fg) !important;
+  --secondary: color-mix(in srgb, var(--hx-bg) 70%, var(--hx-accent) 4.5%) !important;
+  --secondary-foreground: color-mix(in srgb, var(--hx-fg) 90%, var(--hx-bg)) !important;
+  --muted: color-mix(in srgb, var(--hx-bg) 74%, var(--hx-accent) 3%) !important;
+  --muted-foreground: var(--hx-dim) !important;
+  --accent: var(--hx-hover) !important;
+  --accent-foreground: var(--hx-fg) !important;
+  --border: var(--hx-glass-edge) !important;
+  --input: var(--hx-glass-edge) !important;
+  --ring: var(--hx-accent) !important;
+  --card-border: var(--hx-glass-edge) !important;
+  --card-edge: var(--hx-glass-hi) !important;
+  --glass-border: var(--hx-glass-edge) !important;
+  --glass-highlight: var(--hx-glass-hi) !important;
+  --foreground: var(--hx-fg) !important;
+  --primary: var(--hx-accent) !important;
+  --primary-foreground: var(--hx-bg) !important;
+  --cta: var(--hx-accent) !important;
+  --cta-foreground: var(--hx-bg) !important;
+  --link: var(--hx-accent) !important;
+  --nux-focus-ring: var(--hx-accent) !important;
+  --focus-ring-color: var(--hx-accent) !important;
+
+  /* Tailwind v4 / shadcn color token aliases */
+  --color-background: var(--hx-bg) !important;
+  --color-foreground: var(--hx-fg) !important;
+  --color-sidebar: var(--hx-glass-strong) !important;
+  --color-sidebar-foreground: var(--hx-fg) !important;
+  --color-sidebar-accent: var(--hx-active) !important;
+  --color-sidebar-border: var(--hx-glass-edge) !important;
+  --color-card: var(--hx-glass-bg) !important;
+  --color-card-foreground: var(--hx-fg) !important;
+  --color-popover: var(--hx-glass-strong) !important;
+  --color-popover-foreground: var(--hx-fg) !important;
+  --color-primary: var(--hx-accent) !important;
+  --color-primary-foreground: var(--hx-bg) !important;
+  --color-secondary: color-mix(in srgb, var(--hx-bg) 70%, var(--hx-accent) 4.5%) !important;
+  --color-secondary-foreground: color-mix(in srgb, var(--hx-fg) 90%, var(--hx-bg)) !important;
+  --color-muted: color-mix(in srgb, var(--hx-bg) 74%, var(--hx-accent) 3%) !important;
+  --color-muted-foreground: var(--hx-dim) !important;
+  --color-accent: var(--hx-hover) !important;
+  --color-accent-foreground: var(--hx-fg) !important;
+  --color-border: var(--hx-glass-edge) !important;
+  --color-input: var(--hx-glass-edge) !important;
+  --color-ring: var(--hx-accent) !important;
+
+  /* Clean subtle rounding */
+  --card-radius: 8px !important;
+  --nux-radius-md: 6px !important;
+  --nux-radius-lg: 8px !important;
+  --nux-radius-xl: 10px !important;
+  --nux-composer-radius: 10px !important;
+  --glass-shadow: 0 8px 28px rgba(0, 0, 0, .28) !important;
+  --peek-shadow: 0 8px 24px rgba(0, 0, 0, .26) !important;
+}
+
+/* 2. Typography & Root Shell Transparency --------------------------------- */
+html,
+body,
+#root {
+  color-scheme: dark !important;
+  color: var(--hx-fg) !important;
+}
+
+html, body, button, input, textarea, select, [role="menu"], [role="dialog"] {
+  font-family: var(--hx-font-uiFont) !important;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+pre, code, kbd, samp, .font-mono, [class*="font-mono"], .xterm, .monaco-editor, .cm-editor {
+  font-family: var(--hx-font-codeFont) !important;
+}
+pre *, code *, .font-mono *, [class*="font-mono"] * { font-family: inherit !important; }
+
+/* Remove opaque default workspace panes so theme depth & lattice show through */
+.agy-shell,
+.agy-sheet,
+.agy-sheet [data-sheet-inset],
+[class*="group/pane"],
+.group\/pane,
+.agy-sheet [class*="group/pane"],
+.browser-hole-opaque,
+.browser-hole-ancestor,
+[class*="browser-hole"] {
+  background-color: transparent !important;
+  border-color: var(--hx-glass-edge) !important;
+}
+
+/* 3. Viewport depth behind frosted glass ---------------------------------- */
+body {
+  background-color: var(--hx-bg) !important;
+  background-image:
+    radial-gradient(ellipse 68% 48% at 74% 14%, color-mix(in srgb, var(--hx-accent) 11%, transparent), transparent 64%),
+    radial-gradient(ellipse 56% 46% at 20% 84%, color-mix(in srgb, var(--hx-accent) 8%, transparent), transparent 66%),
+    linear-gradient(180deg, color-mix(in srgb, var(--hx-bg) 95%, var(--hx-accent)) 0%, var(--hx-bg) 52%, var(--hx-surface-deep) 100%);
+  background-attachment: fixed;
+}
+
+/* 4. Header & Left Sidebar — Translucent without trapping stacking contexts */
+/* NOTE: Avoid backdrop-filter on header/aside so native menubar dropdowns   */
+/* and Radix popovers are never clipped or painted behind the sidebar.       */
+header,
+.antigravity-header {
+  background-color: color-mix(in srgb, var(--hx-bg) 78%, transparent) !important;
+  border-bottom-color: var(--hx-glass-edge) !important;
+  color: var(--hx-fg) !important;
+}
+
+[data-testid="left-sidebar"],
+.bg-sidebar,
+aside {
+  background-color: color-mix(in srgb, var(--hx-bg) 82%, var(--hx-accent) 2.5%) !important;
+  border-right: 1px solid var(--hx-glass-edge) !important;
+  color: var(--hx-fg) !important;
+}
+
+.bg-sidebar .agy-button,
+.bg-sidebar a,
+.bg-sidebar button,
+.agy-sidebar-row {
+  border-color: transparent !important;
+  color: color-mix(in srgb, var(--hx-fg) 86%, var(--hx-bg)) !important;
+  border-radius: 6px !important;
+}
+
+.bg-sidebar .agy-button:hover,
+.bg-sidebar a:hover,
+.bg-sidebar button:hover,
+.agy-sidebar-row:hover {
+  background-color: var(--hx-hover) !important;
+  color: var(--hx-fg) !important;
+  box-shadow: inset 0 0 0 1px var(--hx-glass-edge) !important;
+}
+
+.bg-sidebar [class*="bg-accent"],
+.bg-sidebar [class*="bg-sidebar-accent"],
+.bg-sidebar [aria-selected="true"],
+.agy-sidebar-row[aria-selected="true"],
+.agy-sidebar-row[data-active="true"] {
+  background-color: var(--hx-active) !important;
+  box-shadow: inset 2px 0 0 0 var(--hx-accent), inset 0 0 0 1px color-mix(in srgb, var(--hx-accent) 26%, transparent) !important;
+  color: var(--hx-fg) !important;
+}
+
+/* 5. Simple Translucent Glass Surfaces ------------------------------------ */
+.surface-composer,
+.surface-glass,
+.agy-card,
+.artifact-card,
+.agy-callout,
+.agy-takeover-card,
+#antigravity\.agentSidePanelInputBox,
+[id="antigravity.agentSidePanelInputBox"],
+[data-testid="artifact-card"],
+[data-testid="changed-files-card"],
+[data-testid="changed-files-card-review"],
+[role="menu"],
+[role="listbox"],
+[role="dialog"],
+[role="alertdialog"],
+.quick-input-widget,
+[data-radix-popper-content-wrapper] > *,
+[data-radix-menu-content] {
+  border-radius: 8px !important;
+  background-color: var(--hx-glass-bg) !important;
+  background-image: linear-gradient(180deg, color-mix(in srgb, var(--hx-accent) 5%, rgba(255, 255, 255, .03)) 0%, rgba(255, 255, 255, .005) 100%) !important;
+  border: 1px solid var(--hx-glass-edge) !important;
+  color: var(--hx-fg) !important;
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--hx-fg) 8%, transparent),
+    0 8px 28px rgba(0, 0, 0, .28) !important;
+  backdrop-filter: blur(16px) saturate(1.3) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(1.3) !important;
+}
+
+/* Popovers & dialogs slightly more opaque for clean legibility */
+[role="menu"],
+[role="listbox"],
+[role="dialog"],
+[role="alertdialog"],
+.quick-input-widget,
+[data-radix-popper-content-wrapper] > *,
+[data-radix-menu-content] {
+  background-color: color-mix(in srgb, var(--hx-bg) 90%, var(--hx-accent) 3%) !important;
+  border-color: color-mix(in srgb, var(--hx-accent) 28%, var(--hx-glass-edge)) !important;
+}
+
+[data-radix-popper-content-wrapper],
+.menubar-menu-items-holder,
+.monaco-menu-container {
+  z-index: 99999 !important;
+}
+
+.surface-composer,
+#antigravity\.agentSidePanelInputBox,
+[id="antigravity.agentSidePanelInputBox"] {
+  border-radius: 10px !important;
+}
+
+.surface-composer > .surface-composer-card,
+.surface-composer [data-testid="agent-input-box"] {
+  background-color: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.surface-composer:focus-within,
+#antigravity\.agentSidePanelInputBox:focus-within,
+[id="antigravity.agentSidePanelInputBox"]:focus-within {
+  background-color: color-mix(in srgb, var(--hx-bg) 74%, var(--hx-accent) 3%) !important;
+  border-color: color-mix(in srgb, var(--hx-accent) 48%, var(--hx-glass-edge)) !important;
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--hx-accent) 18%, transparent),
+    0 0 0 2px color-mix(in srgb, var(--hx-accent) 16%, transparent),
+    0 10px 30px rgba(0, 0, 0, .32) !important;
+}
+
+/* User message bubbles — strip outer wrapper bg/border, keep only inner bubble */
+[class*="group/user-input-step"],
+[data-testid="user-message"] {
+  background-color: transparent !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.agy-user-bubble {
+  border-radius: 8px !important;
+  background-color: color-mix(in srgb, var(--hx-bg) 66%, var(--hx-accent) 7%) !important;
+  border: 1px solid color-mix(in srgb, var(--hx-accent) 24%, var(--hx-glass-edge)) !important;
+  color: var(--hx-fg) !important;
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--hx-accent) 10%, transparent) !important;
+  backdrop-filter: blur(12px) saturate(1.2) !important;
+  -webkit-backdrop-filter: blur(12px) saturate(1.2) !important;
+}
+
+/* Markdown typography & code wells */
+[data-markdown-root] {
+  color: var(--hx-fg) !important;
+}
+[data-markdown-root] h1,
+[data-markdown-root] h2,
+[data-markdown-root] h3 {
+  color: color-mix(in srgb, var(--hx-fg) 92%, var(--hx-accent)) !important;
+  border-bottom-color: var(--hx-line-dim) !important;
+}
+[data-markdown-root] strong,
+[data-markdown-root] b {
+  color: color-mix(in srgb, var(--hx-fg) 84%, var(--hx-accent)) !important;
+}
+[data-markdown-root] a {
+  color: var(--hx-accent) !important;
+}
+[data-markdown-root] blockquote {
+  border-left: 2px solid var(--hx-accent) !important;
+  background-color: color-mix(in srgb, var(--hx-bg) 60%, var(--hx-accent) 4%) !important;
+  color: color-mix(in srgb, var(--hx-fg) 86%, var(--hx-bg)) !important;
+}
+[data-markdown-root] hr {
+  border-color: var(--hx-line-dim) !important;
+}
+[data-markdown-root] table,
+[data-markdown-root] th,
+[data-markdown-root] td {
+  border-color: var(--hx-glass-edge) !important;
+}
+[data-markdown-root] th {
+  background-color: color-mix(in srgb, var(--hx-bg) 70%, var(--hx-accent) 6%) !important;
+}
+
+pre,
+.code-block-container,
+div:has(> pre[class*="language-"]) {
+  border-radius: 8px !important;
+  background-color: color-mix(in srgb, var(--hx-surface-deep) 78%, transparent) !important;
+  border: 1px solid var(--hx-glass-edge) !important;
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--hx-fg) 5%, transparent) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+:not(pre) > code,
+code:not(pre code) {
+  border-radius: 4px !important;
+  background-color: color-mix(in srgb, var(--hx-accent) 12%, var(--hx-surface-deep)) !important;
+  border: 1px solid color-mix(in srgb, var(--hx-accent) 22%, transparent) !important;
+  color: color-mix(in srgb, var(--hx-accent) 72%, var(--hx-fg)) !important;
+  padding: 0.08em 0.36em;
+}
+
+/* 6. Buttons, rows & inputs — clean theme-matched states ------------------ */
+.agy-button,
+.agy-sidebar-row,
+button,
+[role="menuitem"],
+[role="option"],
+[role="tab"] {
+  border-radius: 6px;
+  transition: background-color .18s ease, box-shadow .18s ease, border-color .18s ease, color .18s ease;
+}
+
+.agy-button:hover:not(:disabled),
+[role="menuitem"]:hover,
+[role="menuitem"][data-highlighted],
+[role="option"]:hover,
+[role="option"][data-highlighted],
+[role="tab"]:hover {
+  background-color: var(--hx-hover) !important;
+  color: var(--hx-fg) !important;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--hx-accent) 24%, transparent);
+}
+
+[role="tab"][aria-selected="true"],
+[role="option"][aria-selected="true"] {
+  background-color: var(--hx-active) !important;
+  color: var(--hx-fg) !important;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--hx-accent) 36%, transparent);
+}
+
+input[type="text"],
+input[type="search"],
+textarea,
+select {
+  border-radius: 6px;
+  background-color: color-mix(in srgb, var(--hx-bg) 66%, transparent);
+  border-color: var(--hx-glass-edge);
+  color: var(--hx-fg);
+}
+input::placeholder,
+textarea::placeholder {
+  color: var(--hx-dim) !important;
+}
+
+/* 7. Harness Settings Modal — Theme-matched Nano Glass -------------------- */
+.hx-root .hx-modal {
+  background: color-mix(in srgb, var(--hx-bg) 88%, var(--hx-accent) 3%) !important;
+  border: 1px solid color-mix(in srgb, var(--hx-accent) 30%, var(--hx-glass-edge)) !important;
+  backdrop-filter: blur(18px) saturate(1.25) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(1.25) !important;
+}
+.hx-root .hx-side,
+.hx-root .hx-head {
+  background: color-mix(in srgb, var(--hx-bg) 78%, var(--hx-accent) 4%) !important;
+  border-color: var(--hx-glass-edge) !important;
+}
+.hx-root .hx-card,
+.hx-root .hx-seg button,
+.hx-root .hx-font {
+  background: color-mix(in srgb, var(--hx-bg) 72%, var(--hx-accent) 4%) !important;
+  border-color: var(--hx-glass-edge) !important;
+}
+.hx-root .hx-tab.hx-on,
+.hx-root .hx-seg button.hx-on {
+  background: var(--hx-accent) !important;
+  color: var(--hx-bg) !important;
+}
+
+/* 8. Selection, carets, focus, scrollbars --------------------------------- */
+::selection {
+  background: color-mix(in srgb, var(--hx-accent) 36%, transparent);
+  color: var(--hx-fg);
+}
+textarea, input, [contenteditable="true"] { caret-color: var(--hx-accent); }
+:focus-visible {
+  outline: 1px solid var(--hx-accent) !important;
+  outline-offset: 2px;
+}
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: transparent !important; }
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--hx-accent) 22%, color-mix(in srgb, var(--hx-fg) 14%, transparent)) !important;
+  border-radius: 4px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--hx-accent) 55%, transparent) !important;
+  background-clip: padding-box;
+}
+
+/* 9. Fine Technical Grid Lattice ------------------------------------------ */
+html[data-hx-lattice="on"]::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--hx-accent) 4.5%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--hx-accent) 4.5%, transparent) 1px, transparent 1px);
+  background-size: 32px 32px;
+  -webkit-mask-image: radial-gradient(ellipse 74% 66% at 50% 42%, #000 18%, transparent 86%);
+  mask-image: radial-gradient(ellipse 74% 66% at 50% 42%, #000 18%, transparent 86%);
+}
+
+/* 10. Atmospheric Volumetric Backdrop ------------------------------------- */
+html[data-hx-backdrop="on"]::after {
+  content: "";
+  position: fixed;
+  inset: -18%;
+  pointer-events: none;
+  z-index: 0;
+  opacity: .46;
+  background:
+    radial-gradient(38% 34% at 24% 26%, color-mix(in srgb, var(--hx-accent) 11%, transparent), transparent 72%),
+    radial-gradient(34% 38% at 78% 66%, color-mix(in srgb, var(--hx-accent) 8%, transparent), transparent 74%),
+    radial-gradient(48% 28% at 52% 92%, color-mix(in srgb, var(--hx-fg) 4%, transparent), transparent 70%);
+  animation: hx-nano-drift 56s ease-in-out infinite alternate;
+}
+@keyframes hx-nano-drift {
+  from { transform: translate3d(-1.8%, -1.2%, 0) scale(1); }
+  to   { transform: translate3d(2.2%, 1.8%, 0) scale(1.06); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+
+/* 11. Reversible Scene Reveal (intro / overload) — never deletes DOM ------ */
+html[data-hx-scene] { background: var(--hx-bg) !important; }
+html[data-hx-scene] body {
+  clip-path: circle(var(--hx-reveal, 0px) at var(--hx-sx, 50%) var(--hx-sy, 50%)) !important;
+  pointer-events: none !important;
+}
+html[data-hx-scene]::before,
+html[data-hx-scene]::after { display: none; }
+
+/* 12. Tek accessible hit area (invisible, pure canvas material) ----------- */
+#hx-nano-core-hit {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: 0 !important;
+  clip-path: none !important;
+}
+#hx-nano-core-hit:focus-visible {
+  outline: 1px dashed var(--hx-accent) !important;
+  outline-offset: 6px;
+}
+
+/* 13. 4-Stage Smooth Glyph Synthesis Highlight ---------------------------- */
+::highlight(hx-nano-g1) {
+  background-color: color-mix(in srgb, var(--hx-accent) 32%, transparent);
+  color: color-mix(in srgb, var(--hx-fg) 48%, var(--hx-accent));
+}
+::highlight(hx-nano-g2) {
+  background-color: color-mix(in srgb, var(--hx-accent) 18%, transparent);
+  color: color-mix(in srgb, var(--hx-fg) 72%, var(--hx-accent));
+}
+::highlight(hx-nano-g3) {
+  background-color: color-mix(in srgb, var(--hx-accent) 9%, transparent);
+}
+::highlight(hx-nano-g4) {
+  background-color: color-mix(in srgb, var(--hx-accent) 3.5%, transparent);
+}
+
+/* 14. Prompt as Material Entity (progressive nano build / dissolve) ------- */
+html[data-hx-theme="nano"] [data-hx-nano-prompt="hidden"] {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+html[data-hx-theme="nano"] [data-hx-nano-prompt="building"],
+html[data-hx-theme="nano"] [data-hx-nano-prompt="dissolving"] {
+  transition: none !important;
+}
+
+/* 15. Focus on TEK: cleanly hide empty-state AGY logo & greeting text ----- */
+html[data-hx-theme="nano"] [data-hx-nano-hero-hidden="1"] {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  transition: opacity .22s ease !important;
+}
